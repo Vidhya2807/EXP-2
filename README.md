@@ -93,6 +93,8 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 | 7 |0.28 |138|
 | 8 |0.30 |142|
 
+![IMAGE](https://github.com/Vidhya2807/EXP-2/blob/main/open%20table.jpeg)
+
 ### B. Load test
 
 | S. No. | Load current IL (A) | Load voltage VL (V) |
