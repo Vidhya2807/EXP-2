@@ -106,7 +106,7 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 | 5 |5.5 |200 |
 | 6 |7 |195 |
 
-
+![IMAGE](https://github.com/Vidhya2807/EXP-2/blob/main/load%20table.jpeg)
 
 ## FORMULA
 
