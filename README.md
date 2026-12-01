@@ -1,8 +1,8 @@
 ## EXPERIMENT NO. 2 – OCC AND LOAD CHARACTERISTICS OF D.C. SHUNT GENERATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | Vidhya E | **Reg. No.:** | 26018074 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 01-12-2026 | **Batch / Section:** |26ODJ084|
 
 ---
 
@@ -56,7 +56,9 @@ To conduct the open circuit and load test on a D.C. shunt generator and to obtai
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the circuit diagram here ]*
+![IMAGE]()
+
+![IMAGE]()
 
 **Figure 1:** Circuit diagram for OCC and load test of D.C. shunt generator
 
@@ -82,27 +84,27 @@ Perform the open circuit test and the load test in the Virtual Lab (IIT Roorkee)
 
 | S. No. | Field current If (A) | Generated EMF Eg (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |0.16 |115|
+| 2 |0.18 |120|
+| 3 |0.20 |126|
+| 4 |0.21 |129|
+| 5 |0.23 |133|
+| 6 |0.24|135|
+| 7 |0.28 |138|
+| 8 |0.30 |142|
 
 ### B. Load test
 
 | S. No. | Load current IL (A) | Load voltage VL (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
+| 1 |1.2 |220 |
+| 2 |2.8|212|
+| 3 |3.2 |208 |
+| 4 |3.6 |205 |
+| 5 |5.5 |200 |
+| 6 |7 |195 |
+
+
 
 ## FORMULA
 
@@ -114,13 +116,13 @@ Eg – generated EMF (V); VL – terminal (load) voltage (V); Ia – armature cu
 
 ### A. Open circuit characteristics (If vs Eg)
 
-*[ Paste / draw the OCC graph here ]*
+![IMAGE]()
 
 **Figure 4:** Open circuit characteristics
 
 ### B. Load characteristics (IL vs VL)
 
-*[ Paste / draw the load characteristics graph here ]*
+![IMAGE]()
 
 **Figure 5:** Load characteristics
 
